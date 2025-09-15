@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: red;
+}/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+#background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    object-fit: cover; /* This makes the video cover the screen without distortion */
+}
+
+.app-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.4); /* Frosted glass effect */
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Search Container */
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+#city-input {
+    width: 70%;
+    padding: 1rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    outline: none;
+}
+#city-input::placeholder {
+    color: #ddd;
+}
+
+#search-btn {
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 25px;
+    background-color: #f0ad4e;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#search-btn:hover {
+    background-color: #ec971f;
+}
+
+/* Main Weather Card */
+.main-weather-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    margin-bottom: 2rem;
+}
+.city-info h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+.weather-info {
+    text-align: right;
+}
+.temperature {
+    font-size: 4rem;
+    font-weight: 600;
+}
+#weather-icon {
+    width: 100px;
+    height: 100px;
+}
+#weather-description {
+    text-transform: capitalize;
+}
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.detail-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+}
+.detail-card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+.detail-card p {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+/* Forecast Containers */
+.hourly-forecast-container {
+    display: flex;
+    overflow-x: auto; /* Makes it scrollable horizontally */
+    gap: 1rem;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.hourly-card, .daily-card {
+    flex: 0 0 100px; /* Prevents shrinking */
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    text-align: center;
+}
+.hourly-card img, .daily-card img {
+    width: 50px;
+    height: 50px;
+}
+
+.daily-forecast-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1rem;
+}
+
+/* Scrollbar styling for Chrome/Safari */
+.hourly-forecast-container::-webkit-scrollbar {
+    height: 8px;
+}
+.hourly-forecast-container::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 4px;
+}
